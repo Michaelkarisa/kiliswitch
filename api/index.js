@@ -1,5 +1,5 @@
 export default function handler(req, res) {
-  res.status(500).json({
-    success: false
+  res.status(200).json({
+    success: true
   });
 }
